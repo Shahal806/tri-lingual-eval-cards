@@ -8,4 +8,4 @@ Eighteen short prompts to check how a language model handles English, Malayalam,
 
 Every line has an `id`, `language`, `skill`, `prompt`, and `answer`. The examples are fictional. This is a quick check, not a fluency benchmark.
 
-[Hugging Face](https://huggingface.co/datasets/sharah/tri-lingual-eval-cards) currently hosts the original nine-card edition. This repo has the expanded 18-card edition.
+[Hugging Face](https://huggingface.co/datasets/sharah/tri-lingual-eval-cards) mirrors the same 18 cards and six languages.
